@@ -11,7 +11,7 @@
 
 # Hi, I'm GyuB0929 👋
 
-Computer Vision과 LLM을 함께 공부하며, 모델 실험부터 FastAPI 서빙·Docker 배포까지 연결하고 있습니다.
+앞으로 **LLM, RAG, Computer Vision**을 중심으로 차근차근 공부해 나가려 합니다.
 
 ---
 
