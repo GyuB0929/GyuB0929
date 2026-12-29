@@ -1,3 +1,7 @@
+![header](https://capsule-render.vercel.app/api?type=waving&color=#ffbdf9&text=&animation=twinkling&height=80)
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Alkatra&weight=500&size=55&duration=4000&pause=3&color=ffbdf9&center=false&vCenter=false&multiline=true&repeat=true&width=1000&height=100&lines=Welcome+to+GYUB0929+GitHub!)](https://git.io/typing-svg)
+---
 # Hi, I'm GyuB0929 👋
 
 Computer Vision과 LLM을 함께 공부하며, 모델 실험부터 FastAPI 서빙·Docker 배포까지 연결하고 있습니다.
@@ -26,7 +30,6 @@ Computer Vision과 LLM을 함께 공부하며, 모델 실험부터 FastAPI 서�
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 ---
 
